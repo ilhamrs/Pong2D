@@ -8,6 +8,8 @@ public class Racket : MonoBehaviour
     private Animator anim;
     public float speed;
     public string axis = "Vertical";
+    public bool isTouchMode = false;
+    public Joystick joystick;
     // Start is called before the first frame update
     void Start()
     {
@@ -24,7 +26,7 @@ public class Racket : MonoBehaviour
         }
 
         //kontrol racket
-        float v = Input.GetAxis(axis);
+        float v = Input.GetAxis(axis) + joystick.Vertical;
         rb.velocity = new Vector2(0, v) * speed;
         
         //batas atas
