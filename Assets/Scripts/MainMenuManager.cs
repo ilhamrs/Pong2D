@@ -14,6 +14,8 @@ public class MainMenuManager : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+        Application.targetFrameRate = 60;
+        
         MainPanel.SetActive(true);
         HTPPanel.SetActive(false);
         TimerPanel.SetActive(false);
